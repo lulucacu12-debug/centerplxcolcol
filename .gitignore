@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.vercel/
+*.zip
+.DS_Store
+._*
+__MACOSX/
+*.log
