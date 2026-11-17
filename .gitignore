@@ -6,3 +6,8 @@ node_modules/
 ._*
 __MACOSX/
 *.log
+.env
+.env.*
+*.bak
+config.php
+webhook_log.txt

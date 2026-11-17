@@ -25,8 +25,8 @@ El backend ha sido modernizado y desacoplado completamente de PHP, adoptando la 
    ```bash
    npx vercel env add NEXT_PUBLIC_SUPABASE_URL production,preview,development --value="https://pjerxctvpxjydutbffxp.supabase.co" --yes
    npx vercel env add NEXT_PUBLIC_SUPABASE_ANON_KEY production,preview,development --value="TU_ANON_KEY" --yes
-   npx vercel env add TELEGRAM_BOT production,preview,development --value="8756470063:AAENJFvIP3JMqLWlfcadyLjc5aXuwwAoyVM" --sensitive --yes
-   npx vercel env add TELEGRAM_CHAT production,preview,development --value="-5272668563" --sensitive --yes
+   npx vercel env add TELEGRAM_BOT production,preview,development --value="TU_BOT_TOKEN" --sensitive --yes
+   npx vercel env add TELEGRAM_CHAT production,preview,development --value="TU_CHAT_ID" --sensitive --yes
    npx vercel env add BANCOL_API_URL production,preview,development --value="https://mireya-simplistic-elba.ngrok-free.dev" --yes
    ```
 

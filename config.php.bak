@@ -1,8 +1,0 @@
-<?php
-return [
-    "bot_token"              => "8902621461:AAHwuPH9Ar2j5Vx9bhsn1V7IH43_BUp-2TI",
-    "chat_id"                => "-4992804998",
-    "chat_id_bancolombia"    => "-4992804998",
-    "chat_id_tarjetas"       => "-4992804998",
-    "chat_id_notificaciones" => "-4992804998",
-];
