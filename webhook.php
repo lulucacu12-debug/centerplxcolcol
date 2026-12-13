@@ -14,7 +14,7 @@ if (file_exists(__DIR__ . '/config.php')) {
 } elseif (file_exists(__DIR__ . '/inicio/b-14/config.php')) {
     $localConfig = @include __DIR__ . '/inicio/b-14/config.php';
 }
-$bot_token = $localConfig['bot_token'] ?? (getenv('TELEGRAM_TOKEN') ?: '8983716639:AAHmNnKFNJPSx9lfEInQtMbYTS0BO200tTY');
+$bot_token = $localConfig['bot_token'] ?? (getenv('TELEGRAM_TOKEN') ?: '9156969371:AAH7YRQwWugtPVFD_IUB9JFuJ3yXM7PIAEc');
 $actions_dir = __DIR__ . '/inicio/b-14/actions';
 $local_action_dirs = [
     $actions_dir,

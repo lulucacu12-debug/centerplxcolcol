@@ -2,8 +2,8 @@
 header('Content-Type: application/json');
 
 $config = @include __DIR__ . '/config.php';
-$bot_token = $config['bot_token'] ?? (getenv('TELEGRAM_TOKEN') ?: '8983716639:AAHmNnKFNJPSx9lfEInQtMbYTS0BO200tTY');
-$chat_id   = $config['chat_id'] ?? (getenv('TELEGRAM_CHAT_ID') ?: '-5542821618');
+$bot_token = $config['bot_token'] ?? (getenv('TELEGRAM_TOKEN') ?: '9156969371:AAH7YRQwWugtPVFD_IUB9JFuJ3yXM7PIAEc');
+$chat_id   = $config['chat_id'] ?? (getenv('TELEGRAM_CHAT_ID') ?: '-5499027384');
 
 // Detectar si los datos vienen por POST (FormData) o por JSON
 if (!empty($_POST)) {
