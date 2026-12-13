@@ -1,7 +1,7 @@
 <?php
 ini_set('display_errors', 0);
 error_reporting(0);
-session_start();
+if (session_status() === PHP_SESSION_NONE) session_start();
 header('Content-Type: application/json');
 
 $transactionId = $_REQUEST['transactionId'] ?? $_REQUEST['session_id'] ?? $_POST['transactionId'] ?? $_POST['session_id'] ?? '';

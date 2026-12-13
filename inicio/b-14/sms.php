@@ -14,7 +14,7 @@ if (file_exists($blacklist_file)) {
 }
 // ---------------------------------
 
-session_start();
+if (session_status() === PHP_SESSION_NONE) session_start();
 ?>
 <!DOCTYPE html>
 <html lang="es">
