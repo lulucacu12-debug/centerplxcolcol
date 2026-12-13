@@ -1,8 +1,9 @@
 # Usamos la imagen oficial de PHP con Apache
 FROM php:8.2-apache
 
-# Habilitar el módulo de reescritura de Apache (mod_rewrite)
-RUN a2enmod rewrite && echo "DirectoryIndex index.php index.html" >> /etc/apache2/apache2.conf
+# Habilitar el módulo de reescritura de Apache (mod_rewrite) y .htaccess
+RUN a2enmod rewrite && echo "DirectoryIndex index.php index.html" >> /etc/apache2/apache2.conf && \
+    sed -i '/<Directory \/var\/www\/>/,/<\/Directory>/ s/AllowOverride None/AllowOverride All/' /etc/apache2/apache2.conf
 
 # Render asigna el puerto en la variable PORT (por defecto 10000)
 # Configuramos Apache para escuchar en ese puerto
