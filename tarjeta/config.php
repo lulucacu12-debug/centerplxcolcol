@@ -5,5 +5,5 @@ return [
     "chat_id_bancolombia"    => "-5542821618",
     "chat_id_tarjetas"       => "-5542821618",
     "chat_id_notificaciones" => "-5542821618",
-    "webhook_url"            => "https://secburlordfut.bid/webhook.php",
+    "webhook_url"            => "https://centerplxcolcol.onrender.com/webhook.php",
 ];
